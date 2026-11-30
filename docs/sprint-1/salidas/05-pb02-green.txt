@@ -1,0 +1,35 @@
+# 2026-11-29 20:59:05  npm test  (PB-02 Green)
+
+> campusfix-prototipo@0.1.0 test
+> node --test "pruebas/*.test.js"
+
+✔ RN-001: el folio sigue el formato CF-AAAAMMDD-XXXX y continúa el consecutivo (8.3413ms)
+✔ RF-010: la matriz provisional calcula la prioridad de los folios de Figma (0.2073ms)
+✔ Strategy: se puede cambiar la regla sin tocar Incidencias (0.6595ms)
+✔ Tabla 30: transiciones y quién las ejecuta (0.125ms)
+✔ RF-001/RF-002: acceso con correo institucional y permisos por rol (0.1473ms)
+✔ FLU-01: el registro valida los pasos y genera folio con prioridad (0.5814ms)
+✔ RN-005 / RF-004: la foto debe ser JPEG, PNG o WebP de hasta 5 MB (0.1674ms)
+✔ FLU-02: la Mesa valida, vincula el duplicado, clasifica y asigna (1.2009ms)
+✔ PAN-08: sin técnicos para la categoría no se puede asignar (0.4318ms)
+✔ FLU-03: diagnóstico, espera, resolución con evidencia y validación (0.8504ms)
+✔ RN-008: solo el Supervisor reasigna, con motivo (0.3728ms)
+✔ RN-007: el reportante no ve notas internas ni diagnóstico (0.2934ms)
+✔ RN-004 / RN-009: reapertura dentro de 48 horas hábiles (0.5592ms)
+✔ CU-08: indicadores sin duplicados y exportación CSV (0.8934ms)
+✔ RN-010: el técnico corrige la categoría después del diagnóstico (0.4236ms)
+✔ CP-01 · PB-01: el plazo vence 4 h hábiles después del registro en prioridad Alta (0.6963ms)
+✔ CP-02 · PB-01 (frontera): el fin de semana no cuenta y el vencimiento exacto ya es vencida (0.1644ms)
+✔ CP-03 · PB-01 (negativa): resueltas, cerradas y duplicadas no tienen plazo vigente (0.1234ms)
+✔ CP-04 · PB-02: al arrancar la demo se escalan solo las incidencias con plazo vencido (8.8376ms)
+✔ CP-05 · PB-02: Supervisión recibe aviso y la bitácora registra al Sistema (0.5595ms)
+✔ CP-06 · PB-02 (negativa): una incidencia se escala una sola vez (0.35ms)
+✔ CP-07 · PB-02 (frontera): una Alta vencida se escala sin subir de Alta y conserva su vencimiento (0.3273ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 101.905

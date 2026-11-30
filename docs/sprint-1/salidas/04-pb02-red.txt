@@ -1,0 +1,126 @@
+# 2026-11-29 20:58:46  npm test  (PB-02 Red)
+
+> campusfix-prototipo@0.1.0 test
+> node --test "pruebas/*.test.js"
+
+✔ RN-001: el folio sigue el formato CF-AAAAMMDD-XXXX y continúa el consecutivo (8.287ms)
+✔ RF-010: la matriz provisional calcula la prioridad de los folios de Figma (0.2128ms)
+✔ Strategy: se puede cambiar la regla sin tocar Incidencias (0.6218ms)
+✔ Tabla 30: transiciones y quién las ejecuta (0.2202ms)
+✔ RF-001/RF-002: acceso con correo institucional y permisos por rol (0.1547ms)
+✔ FLU-01: el registro valida los pasos y genera folio con prioridad (0.8874ms)
+✔ RN-005 / RF-004: la foto debe ser JPEG, PNG o WebP de hasta 5 MB (0.1265ms)
+✔ FLU-02: la Mesa valida, vincula el duplicado, clasifica y asigna (1.236ms)
+✔ PAN-08: sin técnicos para la categoría no se puede asignar (0.3907ms)
+✔ FLU-03: diagnóstico, espera, resolución con evidencia y validación (0.8231ms)
+✔ RN-008: solo el Supervisor reasigna, con motivo (0.372ms)
+✔ RN-007: el reportante no ve notas internas ni diagnóstico (0.2927ms)
+✔ RN-004 / RN-009: reapertura dentro de 48 horas hábiles (0.5735ms)
+✔ CU-08: indicadores sin duplicados y exportación CSV (0.8912ms)
+✔ RN-010: el técnico corrige la categoría después del diagnóstico (0.3949ms)
+✔ CP-01 · PB-01: el plazo vence 4 h hábiles después del registro en prioridad Alta (0.6682ms)
+✔ CP-02 · PB-01 (frontera): el fin de semana no cuenta y el vencimiento exacto ya es vencida (0.1605ms)
+✔ CP-03 · PB-01 (negativa): resueltas, cerradas y duplicadas no tienen plazo vigente (0.7672ms)
+✖ CP-04 · PB-02: al arrancar la demo se escalan solo las incidencias con plazo vencido (8.489ms)
+✖ CP-05 · PB-02: Supervisión recibe aviso y la bitácora registra al Sistema (6.8144ms)
+✖ CP-06 · PB-02 (negativa): una incidencia se escala una sola vez (0.5733ms)
+✖ CP-07 · PB-02 (frontera): una Alta vencida se escala sin subir de Alta y conserva su vencimiento (0.4451ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 18
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 108.0404
+
+✖ failing tests:
+
+test at pruebas\escalamiento.test.js:42:1
+✖ CP-04 · PB-02: al arrancar la demo se escalan solo las incidencias con plazo vencido (8.489ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+  + []
+  - [
+  -   'CF-20261022-0034',
+  -   'CF-20261022-0036'
+  - ]
+  
+      at TestContext.<anonymous> (file:///C:/Users/samue/OneDrive/Documentos/PROYECTOS/TILIN/INGENIERIA%20DE%20SOFTWARE/PRACTICA%203%20-%20PROCESO%20GANTT%20PROTOTIPO/Equipo02_CAMPUSFIX_Practica3/pruebas/escalamiento.test.js:45:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [],
+    expected: [ 'CF-20261022-0034', 'CF-20261022-0036' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at pruebas\escalamiento.test.js:55:1
+✖ CP-05 · PB-02: Supervisión recibe aviso y la bitácora registra al Sistema (6.8144ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(nuevos.some((a) => a.para === 'elena' && a.folio === 'CF-20261022-0034'))
+  
+      at TestContext.<anonymous> (file:///C:/Users/samue/OneDrive/Documentos/PROYECTOS/TILIN/INGENIERIA%20DE%20SOFTWARE/PRACTICA%203%20-%20PROCESO%20GANTT%20PROTOTIPO/Equipo02_CAMPUSFIX_Practica3/pruebas/escalamiento.test.js:60:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at pruebas\escalamiento.test.js:66:1
+✖ CP-06 · PB-02 (negativa): una incidencia se escala una sola vez (0.5733ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  'Media' !== 'Alta'
+  
+      at TestContext.<anonymous> (file:///C:/Users/samue/OneDrive/Documentos/PROYECTOS/TILIN/INGENIERIA%20DE%20SOFTWARE/PRACTICA%203%20-%20PROCESO%20GANTT%20PROTOTIPO/Equipo02_CAMPUSFIX_Practica3/pruebas/escalamiento.test.js:71:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'Media',
+    expected: 'Alta',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at pruebas\escalamiento.test.js:75:1
+✖ CP-07 · PB-02 (frontera): una Alta vencida se escala sin subir de Alta y conserva su vencimiento (0.4451ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(escalarVencidas(base, T('2026-10-23 13:14')).includes(folio))
+  
+      at TestContext.<anonymous> (file:///C:/Users/samue/OneDrive/Documentos/PROYECTOS/TILIN/INGENIERIA%20DE%20SOFTWARE/PRACTICA%203%20-%20PROCESO%20GANTT%20PROTOTIPO/Equipo02_CAMPUSFIX_Practica3/pruebas/escalamiento.test.js:79:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
