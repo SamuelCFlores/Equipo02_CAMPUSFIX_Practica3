@@ -12,7 +12,7 @@ navegante y el revisor humano. No hay otros integrantes.
 
 **Commit de partida:** `2029adc` (rama `main`, cierre de la Práctica 3). **Rama del Sprint:** `sprint-1`.
 
-## Sprint Planning · 20:55–21:05
+## Sprint Planning · 20:55–20:57
 
 - **Por qué es valioso:** la trazabilidad de la Práctica 3 deja el RF-014 (escalamiento) como pendiente. Sin él,
   una incidencia puede quedar sin atención en la bandeja sin que nadie lo note.
@@ -43,3 +43,4 @@ navegante y el revisor humano. No hay otros integrantes.
 | Hora | Hecho desde el anterior | Siguiente | Impedimentos | Trabajo restante (h) |
 |---|---|---|---|---|
 | 20:57 | Planning; issues #1 a #4 creados. | T1 y T2 (TDD). | El tablero de GitHub Projects necesita el permiso `project` en `gh`; Samuel lo autoriza. | 3.25 |
+| 21:10 | T2 (TDD Red 20:57, Green 20:57, Refactor 20:58), T3 (20:59), T4 a T6 (21:00), T7 y T9 (21:02). PR #5 abierto. Tablero con etiquetas `kanban:` en los issues. | T8: revisión de Samuel en el PR y su cambio como conductor. | Sigue sin el permiso `project`; se decide usar etiquetas como tablero. T8 espera al único revisor humano (bloqueo visible en el issue #4). | 0.25 |
