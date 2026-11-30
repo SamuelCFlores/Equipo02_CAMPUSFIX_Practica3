@@ -1,6 +1,9 @@
 // Listado reutilizable (PAN-03): búsqueda por folio o ubicación y filtros por estado y prioridad.
 // Estados de la Tabla 37: normal, vacío y filtrado sin resultados.
+// Sprint 1 (Práctica 4): marca «Vencida» y filtro por plazo de atención para el personal (RF-014).
 import { useMemo, useState } from 'react';
+import { useDatos } from '../estado/almacen.jsx';
+import { plazoAtencion } from '../dominio/escalamiento.js';
 import { ESTADOS } from '../dominio/estados.js';
 import { PRIORIDADES } from '../dominio/reglaPrioridad.js';
 import { ubicacion } from '../dominio/catalogos.js';
@@ -12,6 +15,11 @@ export default function TablaIncidencias({ lista, titulo, vacio, mostrarAtiende 
   const [texto, setTexto] = useState('');
   const [estado, setEstado] = useState('');
   const [prioridad, setPrioridad] = useState('');
+  const [plazo, setPlazo] = useState('');
+  const { yo, ahora } = useDatos();
+  const verPlazo = yo?.rol !== 'reportante';
+  const momento = ahora.toISOString();
+  const vencida = (i) => verPlazo && plazoAtencion(i, momento).vencida === true;
 
   const filtrada = useMemo(() => {
     const t = texto.trim().toLowerCase();
@@ -19,11 +27,13 @@ export default function TablaIncidencias({ lista, titulo, vacio, mostrarAtiende 
       (i) =>
         (!t || i.folio.toLowerCase().includes(t) || ubicacion(i).toLowerCase().includes(t) || i.titulo.toLowerCase().includes(t)) &&
         (!estado || i.estado === estado) &&
-        (!prioridad || i.prioridad === prioridad),
+        (!prioridad || i.prioridad === prioridad) &&
+        (plazo !== 'vencidas' || vencida(i)),
     );
-  }, [lista, texto, estado, prioridad]);
+  }, [lista, texto, estado, prioridad, plazo, momento]);
 
-  const hayFiltro = texto || estado || prioridad;
+  const hayFiltro = texto || estado || prioridad || plazo;
+  const soloVencidas = plazo === 'vencidas' && !texto && !estado && !prioridad;
   const estadosPresentes = ESTADOS.filter((e) => lista.some((i) => i.estado === e));
 
   return (
@@ -56,6 +66,15 @@ export default function TablaIncidencias({ lista, titulo, vacio, mostrarAtiende 
               ))}
             </select>
           </div>
+          {verPlazo && (
+            <div className="campo">
+              <label htmlFor="f-plazo">Plazo de atención</label>
+              <select id="f-plazo" value={plazo} onChange={(e) => setPlazo(e.target.value)}>
+                <option value="">Todos</option>
+                <option value="vencidas">Solo vencidas</option>
+              </select>
+            </div>
+          )}
           {hayFiltro && (
             <button
               type="button"
@@ -64,6 +83,7 @@ export default function TablaIncidencias({ lista, titulo, vacio, mostrarAtiende 
                 setTexto('');
                 setEstado('');
                 setPrioridad('');
+                setPlazo('');
               }}
             >
               Limpiar filtros
@@ -73,8 +93,8 @@ export default function TablaIncidencias({ lista, titulo, vacio, mostrarAtiende 
       </div>
       {filtrada.length === 0 ? (
         <div className="vacio" style={{ borderTop: '1px solid var(--linea)' }}>
-          <b>{hayFiltro ? 'Ninguna incidencia coincide con los filtros' : vacio.titulo}</b>
-          <span>{hayFiltro ? 'Cambia la búsqueda o limpia los filtros.' : vacio.texto}</span>
+          <b>{soloVencidas ? 'No hay incidencias con el plazo vencido' : hayFiltro ? 'Ninguna incidencia coincide con los filtros' : vacio.titulo}</b>
+          <span>{soloVencidas ? 'Todas las incidencias de esta lista están dentro de su plazo de atención.' : hayFiltro ? 'Cambia la búsqueda o limpia los filtros.' : vacio.texto}</span>
         </div>
       ) : (
         <div style={{ overflowX: 'auto', borderTop: '1px solid var(--borde)' }}>
@@ -102,6 +122,11 @@ export default function TablaIncidencias({ lista, titulo, vacio, mostrarAtiende 
                   <td>{i.categoria}</td>
                   <td>
                     <Prioridad valor={i.prioridad} />
+                    {vencida(i) && (
+                      <span className="vencida" title={i.escalamiento ? `Escalada de ${i.escalamiento.de} a ${i.escalamiento.a}` : 'Plazo de atención vencido'}>
+                        Vencida
+                      </span>
+                    )}
                   </td>
                   <td>
                     <Chip estado={i.estado} />

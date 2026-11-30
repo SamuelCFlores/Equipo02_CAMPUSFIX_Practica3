@@ -5,6 +5,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 import { crearBaseInicial } from '../datos/semilla.js';
 import { usuario } from '../dominio/accesos.js';
 import { ahoraSimulado } from '../dominio/reloj.js';
+import { escalarVencidas } from '../dominio/escalamiento.js';
 
 const CLAVE = 'campusfix.demo.v1';
 const Contexto = createContext(null);
@@ -28,7 +29,7 @@ function cargar() {
 
 export function ProveedorDatos({ children }) {
   const [estado, setEstado] = useState(cargar);
-  const [, setPulso] = useState(0);
+  const [pulso, setPulso] = useState(0);
   const [flash, setFlash] = useState(null);
 
   useEffect(() => {
@@ -44,6 +45,16 @@ export function ProveedorDatos({ children }) {
     const id = setInterval(() => setPulso((n) => n + 1), 30000);
     return () => clearInterval(id);
   }, []);
+
+  // RF-014: con cada pulso del reloj (y al cargar o reiniciar) se escalan las incidencias vencidas.
+  // Solo se guarda un estado nuevo si algo se escaló, para no redibujar en vano.
+  useEffect(() => {
+    setEstado((e) => {
+      const base = structuredClone(e.base);
+      const escaladas = escalarVencidas(base, ahoraSimulado(e.inicio).toISOString());
+      return escaladas.length ? { ...e, base } : e;
+    });
+  }, [pulso, estado.inicio]);
 
   const yo = usuario(estado.sesion);
   const ahora = ahoraSimulado(estado.inicio);

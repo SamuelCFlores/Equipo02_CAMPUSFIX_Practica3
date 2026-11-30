@@ -297,3 +297,6 @@ table.tabla { width: 100%; border-collapse: collapse; font-size: 15px; }
   .contenido { padding: 0; }
   .tarjeta, .kpi { break-inside: avoid; }
 }
+
+/* Sprint 1 (Práctica 4) · RF-014: marca de plazo de atención vencido */
+.vencida { display: inline-block; margin-left: 8px; border: 1px solid var(--error-borde); background: var(--error-fondo); color: var(--error); border-radius: 999px; padding: 1px 9px; font-size: 13px; font-weight: 700; white-space: nowrap; }
