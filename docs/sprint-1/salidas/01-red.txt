@@ -1,0 +1,64 @@
+# 2026-11-29 20:57:40  npm test  (TDD Red)
+
+> campusfix-prototipo@0.1.0 test
+> node --test "pruebas/*.test.js"
+
+✔ RN-001: el folio sigue el formato CF-AAAAMMDD-XXXX y continúa el consecutivo (8.5166ms)
+✔ RF-010: la matriz provisional calcula la prioridad de los folios de Figma (0.2234ms)
+✔ Strategy: se puede cambiar la regla sin tocar Incidencias (0.7035ms)
+✔ Tabla 30: transiciones y quién las ejecuta (0.1363ms)
+✔ RF-001/RF-002: acceso con correo institucional y permisos por rol (0.1665ms)
+✔ FLU-01: el registro valida los pasos y genera folio con prioridad (0.6003ms)
+✔ RN-005 / RF-004: la foto debe ser JPEG, PNG o WebP de hasta 5 MB (0.1276ms)
+✔ FLU-02: la Mesa valida, vincula el duplicado, clasifica y asigna (1.3185ms)
+✔ PAN-08: sin técnicos para la categoría no se puede asignar (0.4036ms)
+✔ FLU-03: diagnóstico, espera, resolución con evidencia y validación (0.8151ms)
+✔ RN-008: solo el Supervisor reasigna, con motivo (0.3692ms)
+✔ RN-007: el reportante no ve notas internas ni diagnóstico (0.3296ms)
+✔ RN-004 / RN-009: reapertura dentro de 48 horas hábiles (0.562ms)
+✔ CU-08: indicadores sin duplicados y exportación CSV (0.9629ms)
+✔ RN-010: el técnico corrige la categoría después del diagnóstico (0.4064ms)
+✖ CP-01 · PB-01: el plazo vence 4 h hábiles después del registro en prioridad Alta (2.2452ms)
+✖ CP-02 · PB-01 (frontera): el fin de semana no cuenta y el vencimiento exacto ya es vencida (0.1315ms)
+✖ CP-03 · PB-01 (negativa): resueltas, cerradas y duplicadas no tienen plazo vigente (0.1112ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 15
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 106.6136
+
+✖ failing tests:
+
+test at pruebas\escalamiento.test.js:12:1
+✖ CP-01 · PB-01: el plazo vence 4 h hábiles después del registro en prioridad Alta (2.2452ms)
+  TypeError: Cannot read properties of undefined (reading 'aplica')
+      at TestContext.<anonymous> (file:///C:/Users/samue/OneDrive/Documentos/PROYECTOS/TILIN/INGENIERIA%20DE%20SOFTWARE/PRACTICA%203%20-%20PROCESO%20GANTT%20PROTOTIPO/Equipo02_CAMPUSFIX_Practica3/pruebas/escalamiento.test.js:15:22)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.start (node:internal/test_runner/test:1177:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17)
+
+test at pruebas\escalamiento.test.js:21:1
+✖ CP-02 · PB-01 (frontera): el fin de semana no cuenta y el vencimiento exacto ya es vencida (0.1315ms)
+  TypeError: Cannot read properties of undefined (reading 'vence')
+      at TestContext.<anonymous> (file:///C:/Users/samue/OneDrive/Documentos/PROYECTOS/TILIN/INGENIERIA%20DE%20SOFTWARE/PRACTICA%203%20-%20PROCESO%20GANTT%20PROTOTIPO/Equipo02_CAMPUSFIX_Practica3/pruebas/escalamiento.test.js:26:18)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3)
+
+test at pruebas\escalamiento.test.js:31:1
+✖ CP-03 · PB-01 (negativa): resueltas, cerradas y duplicadas no tienen plazo vigente (0.1112ms)
+  TypeError: Cannot read properties of undefined (reading 'aplica')
+      at TestContext.<anonymous> (file:///C:/Users/samue/OneDrive/Documentos/PROYECTOS/TILIN/INGENIERIA%20DE%20SOFTWARE/PRACTICA%203%20-%20PROCESO%20GANTT%20PROTOTIPO/Equipo02_CAMPUSFIX_Practica3/pruebas/escalamiento.test.js:33:102)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7)
