@@ -5,7 +5,7 @@ import { reglaActiva, URGENCIA_INICIAL, PRIORIDADES } from './reglaPrioridad.js'
 import { generarFolio } from './folio.js';
 import { EN_SEGUIMIENTO } from './estados.js';
 import { puede } from './accesos.js';
-import { horasHabilesEntre, sumarHorasHabiles } from './reloj.js';
+import { plazoHabil } from './reloj.js';
 import { ErrorValidacion, ErrorPermiso, exigir, obtener, sinTexto, revisar, emitir, cambiarEstado } from './nucleo.js';
 
 export const MENSAJES = {
@@ -307,13 +307,8 @@ export function agregarNota(base, u, folio, texto, ahora) {
 
 export function plazoReapertura(inc, ahora) {
   if (inc.estado !== 'Cerrado' || !inc.cierre) return { aplica: false };
-  const usadas = horasHabilesEntre(inc.cierre, ahora);
-  return {
-    aplica: true,
-    disponible: usadas < PLAZO_REAPERTURA_HORAS,
-    vence: sumarHorasHabiles(inc.cierre, PLAZO_REAPERTURA_HORAS).toISOString(),
-    horasRestantes: Math.max(0, PLAZO_REAPERTURA_HORAS - usadas),
-  };
+  const { vence, vencido, horasRestantes } = plazoHabil(inc.cierre, PLAZO_REAPERTURA_HORAS, ahora);
+  return { aplica: true, disponible: !vencido, vence, horasRestantes };
 }
 
 export function solicitarReapertura(base, u, folio, motivo, ahora) {
