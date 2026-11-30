@@ -1,7 +1,7 @@
 {
   "name": "campusfix-prototipo",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Prototipo frontend de CAMPUSFIX: reporte y atención de incidencias de infraestructura (Práctica 3, Ingeniería de Software).",
   "type": "module",
   "scripts": {

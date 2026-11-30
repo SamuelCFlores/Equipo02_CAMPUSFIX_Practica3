@@ -2,14 +2,14 @@
 
 Prototipo funcional de **CAMPUSFIX**, el sistema para reportar y dar seguimiento a incidencias de infraestructura (aulas, laboratorios, sanitarios, red y mobiliario) de la Universidad Metropolitana del Centro, Campus Centro. La universidad y todos los datos son ficticios.
 
-Práctica 3 de Ingeniería de Software: proceso tradicional, diagrama de Gantt y prototipo asistido por IA. El prototipo se construye sobre el **SRS v1.0** y el **DAS/SDD v1.0** del caso.
+Práctica 3 de Ingeniería de Software: proceso tradicional, diagrama de Gantt y prototipo asistido por IA. El prototipo se construye sobre el **SRS v1.0** y el **DAS/SDD v1.0** del caso. En la **Práctica 4** el mismo repositorio recibe el incremento del Sprint 1 ([abajo](#práctica-4--sprint-1)).
 
 | | |
 |---|---|
 | Caso maestro | CAMPUSFIX |
 | Equipo | Equipo02 |
 | Integrante | Samuel de María Cabrera Flores |
-| Versión | 0.1.0 · 19 de noviembre de 2026 |
+| Versión | 0.2.0 · 29 de noviembre de 2026 (Sprint 1, Práctica 4) · 0.1.0 · 19 de noviembre de 2026 (Práctica 3) |
 
 > Es una **demostración parcial** de la fase de Elaboración. No es el sistema completo, no tiene servidor ni seguridad real y no está validado para uso en producción.
 
@@ -89,6 +89,17 @@ El proyecto sigue **RUP adaptado con un ciclo de prototipado en Elaboración**. 
 
 El despliegue actual y el pendiente están en [`docs/figuras/despliegue-actualizado.png`](docs/figuras/despliegue-actualizado.png).
 
+## Práctica 4 · Sprint 1
+
+Sprint comprimido de una sesión (29 nov 2026) sobre el commit de partida `2029adc`, en la rama `sprint-1` ([PR #5](https://github.com/SamuelCFlores/Equipo02_CAMPUSFIX_Practica3/pull/5)).
+
+- **Sprint Goal:** que una incidencia que excede su plazo de atención se vea como vencida y se escale sola, sin romper FLU-01 a FLU-03.
+- **Incremento (RF-014):** plazo de atención por prioridad (Alta 4, Media 16, Baja 40 horas hábiles, **provisionales**), escalamiento automático una sola vez (la prioridad sube un nivel, aviso a Supervisión y al técnico, registro en bitácora), marca «Vencida» y filtro «Solo vencidas» en los listados del personal, y plazo o aviso de escalamiento en el detalle.
+- **Cómo verlo:** entra como Elena Ruiz (Supervisor) → *Todas las incidencias*. Al arrancar la demo, CF-20261022-0034 y CF-20261022-0036 ya excedieron su plazo y aparecen escaladas.
+- **Pruebas:** `npm test` ejecuta 22 pruebas (15 de la Práctica 3 como regresión y 7 nuevas en `pruebas/escalamiento.test.js`). Las salidas fechadas están en [`docs/sprint-1/salidas/`](docs/sprint-1/salidas).
+- **Registro del Sprint** (Planning, puntos de control, revisión y retrospectiva): [`docs/sprint-1/registro.md`](docs/sprint-1/registro.md). Tablero: issues #1 a #4 con etiquetas `kanban:`.
+- **Integración:** no hay CI automatizada; las pruebas se ejecutan localmente antes de cada commit.
+
 ## Uso de inteligencia artificial
 
 Se usaron dos herramientas, en este orden:
@@ -102,4 +113,4 @@ La IA generó código y textos; el integrante definió el alcance, eligió qué 
 
 ## Limitaciones
 
-Ver [`docs/trazabilidad.md`](docs/trazabilidad.md). En resumen: sin servidor, base de datos, directorio institucional ni correo; las notificaciones son avisos dentro de la aplicación; la regla de prioridad y el calendario laboral son provisionales; faltan el escalamiento automático (RF-014) y la configuración de catálogos (RF-025).
+Ver [`docs/trazabilidad.md`](docs/trazabilidad.md). En resumen: sin servidor, base de datos, directorio institucional ni correo; las notificaciones son avisos dentro de la aplicación; la regla de prioridad y el calendario laboral son provisionales; falta la configuración de catálogos (RF-025). El escalamiento (RF-014) se agregó en el Sprint 1 con plazos provisionales.

@@ -11,7 +11,7 @@ Relación entre los elementos del DAS/SDD v1.0 de CAMPUSFIX y lo que realmente e
 | Componente del DAS | Implementación en el prototipo | Estado |
 |---|---|---|
 | COMP-01 Accesos | `src/dominio/accesos.js`, `src/pantallas/Acceso.jsx` | Simulado: cuentas de demostración y permisos por rol; sin directorio institucional ni token. |
-| COMP-02 Incidencias | `src/dominio/incidencias.js`, `folio.js`, `estados.js`, `nucleo.js` | Implementado: registro, folio, revisión, clasificación, duplicados, diagnóstico, espera, resolución, reapertura. |
+| COMP-02 Incidencias | `src/dominio/incidencias.js`, `folio.js`, `estados.js`, `nucleo.js`, `escalamiento.js` | Implementado: registro, folio, revisión, clasificación, duplicados, diagnóstico, espera, resolución, reapertura y escalamiento por plazo vencido (Sprint 1). |
 | COMP-03 Asignación y atención | `src/dominio/asignacion.js` | Implementado: técnicos por categoría, carga, tablero, asignación, reasignación y validación de cierre. Sin escalamiento automático. |
 | COMP-04 Notificaciones | `src/dominio/observadores.js` (`Notificaciones`), panel de avisos en `src/componentes/Marco.jsx` | Simulado: avisos dentro de la aplicación; sin correo ni reintentos. |
 | COMP-05 Reportes y métricas | `src/dominio/metricas.js`, `src/pantallas/Indicadores.jsx` | Implementado: indicadores, recurrencias, fallas críticas y CSV. PDF mediante la impresión del navegador. |
@@ -58,7 +58,7 @@ Relación entre los elementos del DAS/SDD v1.0 de CAMPUSFIX y lo que realmente e
 | RF-001 | Simulado | Sin directorio institucional. |
 | RF-002 | Implementado | Permisos por rol y rutas protegidas. |
 | RF-003 a RF-013 | Implementados | RF-007 solo tiene técnicos con nombre para Plomería, como en Figma. RF-010 usa una regla provisional. |
-| RF-014 | Parcial | Ajuste manual de prioridad con motivo; no hay escalamiento automático por tiempo vencido. |
+| RF-014 | Implementado (Sprint 1) | Ajuste manual de prioridad con motivo y, desde la Práctica 4, escalamiento automático por plazo vencido (`src/dominio/escalamiento.js`). Plazos provisionales: Alta 4, Media 16, Baja 40 h hábiles. |
 | RF-015 a RF-019 | Implementados | RF-017 usa un calendario provisional de lunes a viernes. |
 | RF-020 | Simulado | Avisos dentro de la aplicación, sin correo. |
 | RF-021 a RF-024 | Implementados | RF-022 en memoria del navegador; RF-024 lo marca la Mesa. |
@@ -68,7 +68,7 @@ Relación entre los elementos del DAS/SDD v1.0 de CAMPUSFIX y lo que realmente e
 ## Pendientes declarados
 
 - Servidor, API REST, base de datos, autenticación real y envío de correo.
-- Escalamiento automático (RF-014) y configuración de catálogos (RF-025).
+- Configuración de catálogos (RF-025). Aprobación de los plazos de atención del RF-014 (provisionales desde el Sprint 1).
 - Matriz de prioridad definitiva (PP-01, SUP-06) y calendario laboral institucional.
 - Pruebas con usuarios y auditoría formal de accesibilidad.
 - Versión móvil revisada solo por anchura (sin pantallas móviles dedicadas como en Figma).
