@@ -1,0 +1,7 @@
+# 2026-12-02 22:34:56  node scripts/sistema.mjs (versión final)
+✔ CP-12 · FLU-01: reportar en cuatro pasos y recibir folio — Folio mostrado: CF-20261023-0049; avances: 4
+✔ CP-13 · FLU-02: validar, vincular duplicado, clasificar y asignar — Insignia de la 0042: Asignado
+✔ CP-14 · FLU-03: diagnosticar, esperar, resolver con foto y cerrar — Insignia de la 0042: Cerrado
+✔ CP-15 · RF-014: filtro «Solo vencidas» del Supervisor — 2 filas; 2 con marca Vencida
+✔ CP-16 · RNF-008: controles con etiqueta accesible (acceso y paso 1 del reporte) — 7 controles revisados; sin nombre accesible: ninguno
+✔ CP-23 · RNF-006: vista a 375 px sin desplazamiento horizontal — scrollWidth: mis incidencias 375 px, reportar 375 px, supervisor 375 px

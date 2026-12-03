@@ -1,0 +1,6 @@
+# 5 compilaciones consecutivas: npm run build (Vite 8.3.8, Node 24.16.0, Windows 11) · 2026-12-02 22:34
+# 5 compilaciones consecutivas con npm run build (Vite 8.3.8, Node 24.16.0, Windows 11), 2 dic 2026
+build 2: 5189 ms
+build 3: 5250 ms
+build 4: 5383 ms
+build 5: 5335 ms
