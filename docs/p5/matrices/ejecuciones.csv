@@ -1,0 +1,86 @@
+﻿ID ejecución,Caso,Corte,Versión,Fecha,Entorno,Estado,Resultado observado,Evidencia,Ejecutor
+EJ-001,CP-01,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 2.1 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-002,CP-01,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 2.2 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-003,CP-02,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.5 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-004,CP-02,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.5 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-005,CP-03,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.6 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-006,CP-03,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.3 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-007,CP-08,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.9 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-008,CP-08,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.9 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-009,CP-09,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.5 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-010,CP-09,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.7 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-011,CP-10,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.7 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-012,CP-10,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.5 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-013,CP-11,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 17.3 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-014,CP-11,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 13.8 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-015,CP-21,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Fallido,Fallido en 14.4 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-016,CP-21,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 18.3 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-017,CP-24,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 14.5 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-018,CP-24,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 17.4 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-019,CP-25,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.3 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-020,CP-25,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.2 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-021,CP-27,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.2 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-022,CP-27,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.6 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-023,CP-28,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.2 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-024,CP-28,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.2 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-025,CP-29,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.3 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-026,CP-29,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.2 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-027,CP-04,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 16.6 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-028,CP-04,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 15.0 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-029,CP-05,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.2 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-030,CP-05,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.8 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-031,CP-06,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.0 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-032,CP-06,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.6 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-033,CP-07,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.8 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-034,CP-07,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.6 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-035,CP-22,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Fallido,Fallido en 1.6 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-036,CP-22,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 2.3 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-037,CP-26,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.1 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-038,CP-26,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.8 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-039,CP-30,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.0 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-040,CP-30,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.8 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-041,CP-31,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.7 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-042,CP-31,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.7 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-043,CP-32,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.0 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-044,CP-32,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.6 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-045,CP-33,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 2.1 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-046,CP-33,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.5 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-047,CP-34,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.0 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-048,CP-34,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.5 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-049,CP-35,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.7 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-050,CP-35,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.7 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-051,CP-36,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.5 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-052,CP-36,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.5 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-053,CP-37,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 2.1 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-054,CP-37,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.8 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-055,CP-38,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.5 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-056,CP-38,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.1 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-057,CP-12,Inicial,p5-inicial (732fcad),2026-12-03 04:42 UTC,"Windows 11, Chrome 158 sin ventana, Vite dev",Aprobado,Folio mostrado: CF-20261023-0049; avances: 4,docs/p5/evidencias/CP-12-inicial.png; docs/p5/salidas/00-sistema-inicial.txt,Claude Code
+EJ-058,CP-12,Final,1.0.0-rc.1 (7f500b0),2026-12-03 04:41 UTC,"Windows 11, Chrome 158 sin ventana, Vite dev",Aprobado,Folio mostrado: CF-20261023-0049; avances: 4,docs/p5/evidencias/CP-12-final.png; docs/p5/salidas/08-sistema-final.txt,Claude Code
+EJ-059,CP-13,Inicial,p5-inicial (732fcad),2026-12-03 04:42 UTC,"Windows 11, Chrome 158 sin ventana, Vite dev",Aprobado,Insignia de la 0042: Asignado,docs/p5/evidencias/CP-13-inicial.png; docs/p5/salidas/00-sistema-inicial.txt,Claude Code
+EJ-060,CP-13,Final,1.0.0-rc.1 (7f500b0),2026-12-03 04:41 UTC,"Windows 11, Chrome 158 sin ventana, Vite dev",Aprobado,Insignia de la 0042: Asignado,docs/p5/evidencias/CP-13-final.png; docs/p5/salidas/08-sistema-final.txt,Claude Code
+EJ-061,CP-14,Inicial,p5-inicial (732fcad),2026-12-03 04:42 UTC,"Windows 11, Chrome 158 sin ventana, Vite dev",Aprobado,Insignia de la 0042: Cerrado,docs/p5/evidencias/CP-14-inicial.png; docs/p5/salidas/00-sistema-inicial.txt,Claude Code
+EJ-062,CP-14,Final,1.0.0-rc.1 (7f500b0),2026-12-03 04:41 UTC,"Windows 11, Chrome 158 sin ventana, Vite dev",Aprobado,Insignia de la 0042: Cerrado,docs/p5/evidencias/CP-14-final.png; docs/p5/salidas/08-sistema-final.txt,Claude Code
+EJ-063,CP-15,Inicial,p5-inicial (732fcad),2026-12-03 04:42 UTC,"Windows 11, Chrome 158 sin ventana, Vite dev",Aprobado,2 filas; 2 con marca Vencida,docs/p5/evidencias/CP-15-inicial.png; docs/p5/salidas/00-sistema-inicial.txt,Claude Code
+EJ-064,CP-15,Final,1.0.0-rc.1 (7f500b0),2026-12-03 04:41 UTC,"Windows 11, Chrome 158 sin ventana, Vite dev",Aprobado,2 filas; 2 con marca Vencida,docs/p5/evidencias/CP-15-final.png; docs/p5/salidas/08-sistema-final.txt,Claude Code
+EJ-065,CA-01,Inicial,p5-inicial (732fcad),2026-12-02,Sin ejecutar,No ejecutado,"Pendiente: requiere un usuario que no haya implementado el flujo (Samuel, como PO).",—,—
+EJ-066,CA-01,Final,1.0.0-rc.1 (7f500b0),2026-12-02,Sin ejecutar,No ejecutado,"Pendiente: requiere un usuario que no haya implementado el flujo (Samuel, como PO).",—,—
+EJ-067,CA-02,Inicial,p5-inicial (732fcad),2026-12-02,Sin ejecutar,No ejecutado,"Pendiente: requiere un usuario que no haya implementado el flujo (Samuel, como PO).",—,—
+EJ-068,CA-02,Final,1.0.0-rc.1 (7f500b0),2026-12-02,Sin ejecutar,No ejecutado,"Pendiente: requiere un usuario que no haya implementado el flujo (Samuel, como PO).",—,—
+EJ-069,CA-03,Inicial,p5-inicial (732fcad),2026-12-02,Sin ejecutar,No ejecutado,"Pendiente: requiere un usuario que no haya implementado el flujo (Samuel, como PO).",—,—
+EJ-070,CA-03,Final,1.0.0-rc.1 (7f500b0),2026-12-02,Sin ejecutar,No ejecutado,"Pendiente: requiere un usuario que no haya implementado el flujo (Samuel, como PO).",—,—
+EJ-071,CP-16,Inicial,p5-inicial (732fcad),2026-12-03 04:42 UTC,"Windows 11, Chrome 158 sin ventana, Vite dev",Aprobado,7 controles revisados; sin nombre accesible: ninguno,docs/p5/evidencias/CP-16-inicial.png; docs/p5/salidas/00-sistema-inicial.txt,Claude Code
+EJ-072,CP-16,Final,1.0.0-rc.1 (7f500b0),2026-12-03 04:41 UTC,"Windows 11, Chrome 158 sin ventana, Vite dev",Aprobado,7 controles revisados; sin nombre accesible: ninguno,docs/p5/evidencias/CP-16-final.png; docs/p5/salidas/08-sistema-final.txt,Claude Code
+EJ-073,CP-23,Inicial,p5-inicial (732fcad),2026-12-03 04:42 UTC,"Windows 11, Chrome 158 sin ventana, Vite dev",Aprobado,"scrollWidth: mis incidencias 375 px, reportar 375 px, supervisor 375 px",docs/p5/evidencias/CP-23-inicial.png; docs/p5/salidas/00-sistema-inicial.txt,Claude Code
+EJ-074,CP-23,Final,1.0.0-rc.1 (7f500b0),2026-12-03 04:41 UTC,"Windows 11, Chrome 158 sin ventana, Vite dev",Aprobado,"scrollWidth: mis incidencias 375 px, reportar 375 px, supervisor 375 px",docs/p5/evidencias/CP-23-final.png; docs/p5/salidas/08-sistema-final.txt,Claude Code
+EJ-075,CP-17,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 22.6 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-076,CP-17,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 24.0 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-077,CP-18,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.4 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-078,CP-18,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 1.3 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-079,CP-19,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.7 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-080,CP-19,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.7 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-081,CP-20,Inicial,p5-inicial (732fcad),2026-12-02 22:29:43,"Windows 11, Node 24.16.0",Fallido,Fallido en 2.6 ms,docs/p5/salidas/00-inicial-suite.txt,Claude Code
+EJ-082,CP-20,Final,1.0.0-rc.1 (7f500b0),2026-12-02 22:34:01,"Windows 11, Node 24.16.0",Aprobado,Aprobado en 0.6 ms,docs/p5/salidas/06-final-suite.txt,Claude Code
+EJ-083,RG-01,Regresión,7e58c92,2026-12-02 22:21:34,"Windows 11, Node 24.16.0",Aprobado,"CP-21, CP-22 y suite completa tras la corrección de DEF-001: 24 aprobadas, 0 fallidas",docs/p5/salidas/02-green-def001.txt,Claude Code
+EJ-084,RG-02,Regresión,d69e772,2026-12-02 22:26:33,"Windows 11, Node 24.16.0",Aprobado,"CP-20 y suite completa tras la corrección de DEF-002: 32 aprobadas, 0 fallidas",docs/p5/salidas/05-green-def002.txt,Claude Code
+EJ-085,RG-03,Regresión,7f500b0,2026-12-03 04:43 UTC,"GitHub Actions, ubuntu-latest, Node 22",Aprobado,"CI remoto: npm ci, npm test y npm run build (success)",https://github.com/SamuelCFlores/Equipo02_CAMPUSFIX_Practica3/actions/runs/47037311846,GitHub Actions
