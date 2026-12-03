@@ -7,8 +7,9 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 
-const CHROME = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
-const PORT = 9346;
+// NAVEGADOR permite usar otro navegador Chromium (Microsoft Edge) para la prueba de compatibilidad.
+const CHROME = process.env.NAVEGADOR || 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
+const PORT = process.env.NAVEGADOR ? 9347 : 9346; // un puerto por navegador para no reutilizar una instancia ajena
 const BASE = process.argv[2] || 'http://localhost:5179/';
 const SALIDA = path.resolve(process.argv[3] || 'docs/p5/evidencias');
 const ETIQUETA = process.argv[4] || 'final';
@@ -19,6 +20,7 @@ const chrome = spawn(CHROME, ['--headless=new', '--disable-gpu', '--no-first-run
   `--user-data-dir=${perfil}`, `--remote-debugging-port=${PORT}`, 'about:blank'], { stdio: 'ignore' });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 for (let i = 0; i < 80; i++) { try { if ((await fetch(`http://127.0.0.1:${PORT}/json/version`)).ok) break; } catch {} await sleep(250); }
+console.log('Navegador:', (await (await fetch(`http://127.0.0.1:${PORT}/json/version`)).json()).Browser);
 const target = await (await fetch(`http://127.0.0.1:${PORT}/json/new?about:blank`, { method: 'PUT' })).json();
 const ws = new WebSocket(target.webSocketDebuggerUrl);
 await new Promise((r, j) => { ws.addEventListener('open', r); ws.addEventListener('error', j); });

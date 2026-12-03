@@ -1,4 +1,5 @@
-# 2026-12-02 22:34:56  node scripts/sistema.mjs (versión final)
+# 2026-12-02 22:41:23  node scripts/sistema.mjs (versión final, Chrome)
+Navegador: Chrome/158.0.8127.107
 ✔ CP-12 · FLU-01: reportar en cuatro pasos y recibir folio — Folio mostrado: CF-20261023-0049; avances: 4
 ✔ CP-13 · FLU-02: validar, vincular duplicado, clasificar y asignar — Insignia de la 0042: Asignado
 ✔ CP-14 · FLU-03: diagnosticar, esperar, resolver con foto y cerrar — Insignia de la 0042: Cerrado

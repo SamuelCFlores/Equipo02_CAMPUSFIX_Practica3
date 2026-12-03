@@ -1,0 +1,56 @@
+[
+ {
+  "id": "CP-12",
+  "nombre": "FLU-01: reportar en cuatro pasos y recibir folio",
+  "ok": true,
+  "observado": "Folio mostrado: CF-20261023-0049; avances: 4",
+  "ms": 5909,
+  "evidencia": "CP-12-edge.png",
+  "fecha": "2026-12-03T04:42:33.001Z"
+ },
+ {
+  "id": "CP-13",
+  "nombre": "FLU-02: validar, vincular duplicado, clasificar y asignar",
+  "ok": true,
+  "observado": "Insignia de la 0042: Asignado",
+  "ms": 4513,
+  "evidencia": "CP-13-edge.png",
+  "fecha": "2026-12-03T04:42:37.516Z"
+ },
+ {
+  "id": "CP-14",
+  "nombre": "FLU-03: diagnosticar, esperar, resolver con foto y cerrar",
+  "ok": true,
+  "observado": "Insignia de la 0042: Cerrado",
+  "ms": 9179,
+  "evidencia": "CP-14-edge.png",
+  "fecha": "2026-12-03T04:42:46.695Z"
+ },
+ {
+  "id": "CP-15",
+  "nombre": "RF-014: filtro «Solo vencidas» del Supervisor",
+  "ok": true,
+  "observado": "2 filas; 2 con marca Vencida",
+  "ms": 2751,
+  "evidencia": "CP-15-edge.png",
+  "fecha": "2026-12-03T04:42:49.447Z"
+ },
+ {
+  "id": "CP-16",
+  "nombre": "RNF-008: controles con etiqueta accesible (acceso y paso 1 del reporte)",
+  "ok": true,
+  "observado": "7 controles revisados; sin nombre accesible: ninguno",
+  "ms": 2537,
+  "evidencia": "CP-16-edge.png",
+  "fecha": "2026-12-03T04:42:51.984Z"
+ },
+ {
+  "id": "CP-23",
+  "nombre": "RNF-006: vista a 375 px sin desplazamiento horizontal",
+  "ok": true,
+  "observado": "scrollWidth: mis incidencias 375 px, reportar 375 px, supervisor 375 px",
+  "ms": 3436,
+  "evidencia": "CP-23-edge.png",
+  "fecha": "2026-12-03T04:42:55.420Z"
+ }
+]
