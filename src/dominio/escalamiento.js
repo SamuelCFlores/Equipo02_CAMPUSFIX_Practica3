@@ -13,6 +13,15 @@ export const PRIORIDAD_ESCALADA = { Baja: 'Media', Media: 'Alta', Alta: 'Alta' }
 const SIN_PLAZO = ['Resuelto', 'Cerrado', 'Duplicado'];
 
 /**
+ * Momento desde el que corre el plazo de atención: la última reapertura, si la hubo; si no, el
+ * registro. Así una incidencia reabierta recibe un plazo nuevo (DEF-001, Práctica 5).
+ */
+export function inicioDelPlazo(inc) {
+  const reaperturas = (inc.historial ?? []).filter((h) => h.estado === 'Reabierto');
+  return reaperturas.length ? reaperturas[reaperturas.length - 1].fecha : inc.fecha;
+}
+
+/**
  * Plazo de atención vigente: cuándo vence y si ya venció en `ahora`. Después de un escalamiento se
  * sigue midiendo con la prioridad original, para que el vencimiento mostrado no cambie.
  */
@@ -20,9 +29,7 @@ export function plazoAtencion(inc, ahora) {
   if (SIN_PLAZO.includes(inc.estado)) return { aplica: false };
   const prioridad = inc.escalamiento?.de ?? inc.prioridad;
   const horas = PLAZO_ATENCION_HORAS[prioridad];
-  const reapertura = inc.historial?.filter((h) => h.estado === 'Reabierto').at(-1);
-  const desde = reapertura ? reapertura.fecha : inc.fecha;
-  const { vence, vencido, horasRestantes } = plazoHabil(desde, horas, ahora);
+  const { vence, vencido, horasRestantes } = plazoHabil(inicioDelPlazo(inc), horas, ahora);
   return { aplica: true, horas, vence, vencida: vencido, horasRestantes };
 }
 
