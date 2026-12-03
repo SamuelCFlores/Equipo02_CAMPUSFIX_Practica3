@@ -69,7 +69,8 @@ export class Bitacora extends ObservadorEstado {
     const u = usuario(e.usuario);
     const quien = u ? `${u.nombre} (${ROLES[u.rol]})` : 'Sistema';
     const accion = e.tipo === 'estado' ? `Cambió el estado: ${e.desde} → ${e.hacia}` : ACCIONES[e.tipo] || e.tipo;
-    base.bitacora.push({ n: base.bitacora.length + 1, fecha: e.fecha, quien, folio: e.folio, accion, detalle: e.detalle || '' });
+    // Cada registro se congela: la bitácora solo agrega (RNF-005, DEF-002).
+    base.bitacora.push(Object.freeze({ n: base.bitacora.length + 1, fecha: e.fecha, quien, folio: e.folio, accion, detalle: e.detalle || '' }));
   }
 }
 
