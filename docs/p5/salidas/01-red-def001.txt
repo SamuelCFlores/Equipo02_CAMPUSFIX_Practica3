@@ -1,0 +1,79 @@
+# 2026-12-02 22:21:04  npm test  (P5 · TDD Red DEF-001) · versión p5-inicial + pruebas nuevas
+
+> campusfix-prototipo@0.2.0 test
+> node --test "pruebas/*.test.js"
+
+✖ CP-21 · DEF-001: el plazo de una incidencia reabierta corre desde la reapertura (29.0135ms)
+✖ CP-22 · DEF-001: reabrir no provoca un escalamiento inmediato (3.0789ms)
+✔ RN-001: el folio sigue el formato CF-AAAAMMDD-XXXX y continúa el consecutivo (31.3034ms)
+✔ RF-010: la matriz provisional calcula la prioridad de los folios de Figma (1.4222ms)
+✔ Strategy: se puede cambiar la regla sin tocar Incidencias (2.3224ms)
+✔ Tabla 30: transiciones y quién las ejecuta (0.4731ms)
+✔ RF-001/RF-002: acceso con correo institucional y permisos por rol (0.4669ms)
+✔ FLU-01: el registro valida los pasos y genera folio con prioridad (1.9807ms)
+✔ RN-005 / RF-004: la foto debe ser JPEG, PNG o WebP de hasta 5 MB (0.3837ms)
+✔ FLU-02: la Mesa valida, vincula el duplicado, clasifica y asigna (6.0505ms)
+✔ PAN-08: sin técnicos para la categoría no se puede asignar (1.3231ms)
+✔ FLU-03: diagnóstico, espera, resolución con evidencia y validación (2.6137ms)
+✔ RN-008: solo el Supervisor reasigna, con motivo (1.1587ms)
+✔ RN-007: el reportante no ve notas internas ni diagnóstico (0.9111ms)
+✔ RN-004 / RN-009: reapertura dentro de 48 horas hábiles (2.7903ms)
+✔ CU-08: indicadores sin duplicados y exportación CSV (2.5023ms)
+✔ RN-010: el técnico corrige la categoría después del diagnóstico (1.3205ms)
+✔ CP-01 · PB-01: el plazo vence 4 h hábiles después del registro en prioridad Alta (2.5032ms)
+✔ CP-02 · PB-01 (frontera): el fin de semana no cuenta y el vencimiento exacto ya es vencida (0.4448ms)
+✔ CP-03 · PB-01 (negativa): resueltas, cerradas y duplicadas no tienen plazo vigente (3.4098ms)
+✔ CP-04 · PB-02: al arrancar la demo se escalan solo las incidencias con plazo vencido (40.9978ms)
+✔ CP-05 · PB-02: Supervisión recibe aviso y la bitácora registra al Sistema (1.4961ms)
+✔ CP-06 · PB-02 (negativa): una incidencia se escala una sola vez (1.0816ms)
+✔ CP-07 · PB-02 (frontera): una Alta vencida se escala sin subir de Alta y conserva su vencimiento (1.2318ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 22
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 912.1939
+
+✖ failing tests:
+
+test at pruebas\calidad.test.js:21:1
+✖ CP-21 · DEF-001: el plazo de una incidencia reabierta corre desde la reapertura (29.0135ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  true !== false
+  
+      at TestContext.<anonymous> (file:///C:/Users/samue/OneDrive/Documentos/PROYECTOS/TILIN/INGENIERIA%20DE%20SOFTWARE/PRACTICA%203%20-%20PROCESO%20GANTT%20PROTOTIPO/Equipo02_CAMPUSFIX_Practica3/pruebas/calidad.test.js:25:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.start (node:internal/test_runner/test:1177:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: true,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at pruebas\calidad.test.js:29:1
+✖ CP-22 · DEF-001: reabrir no provoca un escalamiento inmediato (3.0789ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  true !== false
+  
+      at TestContext.<anonymous> (file:///C:/Users/samue/OneDrive/Documentos/PROYECTOS/TILIN/INGENIERIA%20DE%20SOFTWARE/PRACTICA%203%20-%20PROCESO%20GANTT%20PROTOTIPO/Equipo02_CAMPUSFIX_Practica3/pruebas/calidad.test.js:32:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: true,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

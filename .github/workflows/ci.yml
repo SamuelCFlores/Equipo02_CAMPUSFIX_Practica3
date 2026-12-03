@@ -1,0 +1,22 @@
+# Integración continua (Práctica 5): instala dependencias, ejecuta las pruebas y compila.
+name: CI
+on:
+  push:
+    branches: [main, sprint-1, p5-calidad]
+  pull_request:
+    branches: [main]
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Instalar dependencias
+        run: npm ci
+      - name: Pruebas automatizadas (node --test)
+        run: npm test
+      - name: Compilación (vite build)
+        run: npm run build
