@@ -20,7 +20,9 @@ export function plazoAtencion(inc, ahora) {
   if (SIN_PLAZO.includes(inc.estado)) return { aplica: false };
   const prioridad = inc.escalamiento?.de ?? inc.prioridad;
   const horas = PLAZO_ATENCION_HORAS[prioridad];
-  const { vence, vencido, horasRestantes } = plazoHabil(inc.fecha, horas, ahora);
+  const reapertura = inc.historial?.filter((h) => h.estado === 'Reabierto').at(-1);
+  const desde = reapertura ? reapertura.fecha : inc.fecha;
+  const { vence, vencido, horasRestantes } = plazoHabil(desde, horas, ahora);
   return { aplica: true, horas, vence, vencida: vencido, horasRestantes };
 }
 
