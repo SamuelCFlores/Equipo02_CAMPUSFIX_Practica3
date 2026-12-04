@@ -1,0 +1,14 @@
+# 2026-12-02 22:45:43 · verificación del MANUAL.md desde una copia limpia
+$ git clone https://github.com/SamuelCFlores/Equipo02_CAMPUSFIX_Practica3.git && git checkout v1.0.0-rc.1
+7f500b0 Pruebas de sistema en Chrome y Edge; mediciones de fiabilidad y compilación
+$ npm ci --offline
+  run `npm fund` for details
+
+found 0 vulnerabilities
+$ npm test
+ℹ tests 32
+ℹ pass 32
+ℹ fail 0
+$ npm run build
+
+[32m✓ built in 318ms[39m

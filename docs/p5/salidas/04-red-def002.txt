@@ -1,0 +1,72 @@
+# 2026-12-02 22:25:49  npm test  (P5 · suite ampliada, Red DEF-002)
+
+> campusfix-prototipo@0.2.0 test
+> node --test "pruebas/*.test.js"
+
+✔ CP-21 · DEF-001: el plazo de una incidencia reabierta corre desde la reapertura (21.9655ms)
+✔ CP-22 · DEF-001: reabrir no provoca un escalamiento inmediato (2.0352ms)
+✔ CP-08 · RF-003 partición y frontera: descripción de 14, 15 y 16 caracteres; vacía y solo espacios (1.9467ms)
+✔ CP-09 · RF-010 tabla de decisión: impacto + urgencia (9 reglas y entradas fuera de rango) (1.0931ms)
+✔ CP-10 · RF-014 frontera del plazo Alta (4 h hábiles): 3 h 59 min, 4 h y 4 h 01 min (2.435ms)
+✔ CP-11 · caja blanca de escalarVencidas: los cuatro caminos independientes (V(G) = 4) (21.9302ms)
+✔ RN-001: el folio sigue el formato CF-AAAAMMDD-XXXX y continúa el consecutivo (19.1364ms)
+✔ RF-010: la matriz provisional calcula la prioridad de los folios de Figma (0.6092ms)
+✔ Strategy: se puede cambiar la regla sin tocar Incidencias (3.3055ms)
+✔ Tabla 30: transiciones y quién las ejecuta (0.4369ms)
+✔ RF-001/RF-002: acceso con correo institucional y permisos por rol (0.4306ms)
+✔ FLU-01: el registro valida los pasos y genera folio con prioridad (1.3025ms)
+✔ RN-005 / RF-004: la foto debe ser JPEG, PNG o WebP de hasta 5 MB (0.3105ms)
+✔ FLU-02: la Mesa valida, vincula el duplicado, clasifica y asigna (4.3417ms)
+✔ PAN-08: sin técnicos para la categoría no se puede asignar (1.5558ms)
+✔ FLU-03: diagnóstico, espera, resolución con evidencia y validación (2.0539ms)
+✔ RN-008: solo el Supervisor reasigna, con motivo (1.0625ms)
+✔ RN-007: el reportante no ve notas internas ni diagnóstico (1.1226ms)
+✔ RN-004 / RN-009: reapertura dentro de 48 horas hábiles (1.9821ms)
+✔ CU-08: indicadores sin duplicados y exportación CSV (2.8339ms)
+✔ RN-010: el técnico corrige la categoría después del diagnóstico (1.3773ms)
+✔ CP-01 · PB-01: el plazo vence 4 h hábiles después del registro en prioridad Alta (1.8777ms)
+✔ CP-02 · PB-01 (frontera): el fin de semana no cuenta y el vencimiento exacto ya es vencida (1.1546ms)
+✔ CP-03 · PB-01 (negativa): resueltas, cerradas y duplicadas no tienen plazo vigente (0.5181ms)
+✔ CP-04 · PB-02: al arrancar la demo se escalan solo las incidencias con plazo vencido (21.0426ms)
+✔ CP-05 · PB-02: Supervisión recibe aviso y la bitácora registra al Sistema (1.2186ms)
+✔ CP-06 · PB-02 (negativa): una incidencia se escala una sola vez (1.651ms)
+✔ CP-07 · PB-02 (frontera): una Alta vencida se escala sin subir de Alta y conserva su vencimiento (1.2488ms)
+RNF-001 tiempos (ms): 1.405, 0.228, 0.172, 0.136, 0.234
+RF-002 intentos no autorizados bloqueados: 6 de 6
+✔ CP-17 · RNF-001 desempeño: consulta de folios y tablero en ≤ 2.0 s (5 mediciones) (25.6412ms)
+✔ CP-18 · RF-002 seguridad: cada acción protegida se bloquea para los roles sin permiso (1.424ms)
+✔ CP-19 · RNF-004 seguridad: el reportante no recibe el 100 % de las notas internas (1.0363ms)
+✖ CP-20 · RNF-005 seguridad: la bitácora de auditoría no se puede modificar (2.4095ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 31
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1100.4554
+
+✖ failing tests:
+
+test at pruebas\no-funcionales.test.js:62:1
+✖ CP-20 · RNF-005 seguridad: la bitácora de auditoría no se puede modificar (2.4095ms)
+  AssertionError [ERR_ASSERTION]: el registro no debe cambiar
+  + actual - expected
+  
+  + 'alterado'
+  - 'Registró la incidencia'
+  
+      at TestContext.<anonymous> (file:///C:/Users/samue/OneDrive/Documentos/PROYECTOS/TILIN/INGENIERIA%20DE%20SOFTWARE/PRACTICA%203%20-%20PROCESO%20GANTT%20PROTOTIPO/Equipo02_CAMPUSFIX_Practica3/pruebas/no-funcionales.test.js:70:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'alterado',
+    expected: 'Registró la incidencia',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

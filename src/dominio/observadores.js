@@ -23,6 +23,12 @@ export class Notificaciones extends ObservadorEstado {
       for (const id of rol('mesa')) avisar(id, `Solicitud de reapertura · ${e.folio}`, e.detalle);
       return;
     }
+    if (e.tipo === 'escalamiento') {
+      // RF-014: Supervisión y, si ya hay uno, el técnico asignado.
+      for (const id of rol('supervisor')) avisar(id, `${e.folio} excedió su plazo y se escaló`, e.detalle);
+      if (inc.tecnico) avisar(inc.tecnico, `${e.folio} excedió su plazo de atención`, e.detalle);
+      return;
+    }
     if (e.tipo !== 'estado') return;
 
     // El reportante de la incidencia y los reportantes de sus duplicados (RN-003).
@@ -53,6 +59,7 @@ const ACCIONES = {
   diagnostico: 'Actualizó el diagnóstico',
   recategorizacion: 'Corrigió la categoría (RN-010)',
   reapertura_solicitada: 'Solicitó la reapertura',
+  escalamiento: 'Escaló por plazo de atención vencido (RF-014)',
 };
 
 // COMP-06 · Bitácora de auditoría (RF-022). Solo agrega registros; no hay función para editarlos ni
@@ -62,7 +69,8 @@ export class Bitacora extends ObservadorEstado {
     const u = usuario(e.usuario);
     const quien = u ? `${u.nombre} (${ROLES[u.rol]})` : 'Sistema';
     const accion = e.tipo === 'estado' ? `Cambió el estado: ${e.desde} → ${e.hacia}` : ACCIONES[e.tipo] || e.tipo;
-    base.bitacora.push({ n: base.bitacora.length + 1, fecha: e.fecha, quien, folio: e.folio, accion, detalle: e.detalle || '' });
+    // Cada registro se congela: la bitácora solo agrega (RNF-005, DEF-002).
+    base.bitacora.push(Object.freeze({ n: base.bitacora.length + 1, fecha: e.fecha, quien, folio: e.folio, accion, detalle: e.detalle || '' }));
   }
 }
 

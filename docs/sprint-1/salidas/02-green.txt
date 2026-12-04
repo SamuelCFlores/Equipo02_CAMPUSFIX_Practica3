@@ -1,0 +1,31 @@
+# 2026-11-29 20:57:49  npm test  (TDD Green)
+
+> campusfix-prototipo@0.1.0 test
+> node --test "pruebas/*.test.js"
+
+✔ RN-001: el folio sigue el formato CF-AAAAMMDD-XXXX y continúa el consecutivo (8.576ms)
+✔ RF-010: la matriz provisional calcula la prioridad de los folios de Figma (0.2282ms)
+✔ Strategy: se puede cambiar la regla sin tocar Incidencias (0.6424ms)
+✔ Tabla 30: transiciones y quién las ejecuta (0.1416ms)
+✔ RF-001/RF-002: acceso con correo institucional y permisos por rol (0.1542ms)
+✔ FLU-01: el registro valida los pasos y genera folio con prioridad (0.5684ms)
+✔ RN-005 / RF-004: la foto debe ser JPEG, PNG o WebP de hasta 5 MB (0.123ms)
+✔ FLU-02: la Mesa valida, vincula el duplicado, clasifica y asigna (1.1895ms)
+✔ PAN-08: sin técnicos para la categoría no se puede asignar (0.3528ms)
+✔ FLU-03: diagnóstico, espera, resolución con evidencia y validación (0.8109ms)
+✔ RN-008: solo el Supervisor reasigna, con motivo (0.387ms)
+✔ RN-007: el reportante no ve notas internas ni diagnóstico (0.3308ms)
+✔ RN-004 / RN-009: reapertura dentro de 48 horas hábiles (0.6001ms)
+✔ CU-08: indicadores sin duplicados y exportación CSV (1.0787ms)
+✔ RN-010: el técnico corrige la categoría después del diagnóstico (0.4319ms)
+✔ CP-01 · PB-01: el plazo vence 4 h hábiles después del registro en prioridad Alta (0.9841ms)
+✔ CP-02 · PB-01 (frontera): el fin de semana no cuenta y el vencimiento exacto ya es vencida (0.6786ms)
+✔ CP-03 · PB-01 (negativa): resueltas, cerradas y duplicadas no tienen plazo vigente (0.1575ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 103.3994

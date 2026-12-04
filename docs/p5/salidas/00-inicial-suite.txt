@@ -1,0 +1,112 @@
+# 2026-12-02 22:29:43  npm test en p5-inicial (732fcad) con la suite de la P5
+
+> campusfix-prototipo@0.2.0 test
+> node --test "pruebas/*.test.js"
+
+✖ CP-21 · DEF-001: el plazo de una incidencia reabierta corre desde la reapertura (14.3894ms)
+✖ CP-22 · DEF-001: reabrir no provoca un escalamiento inmediato (1.5691ms)
+✔ CP-08 · RF-003 partición y frontera: descripción de 14, 15 y 16 caracteres; vacía y solo espacios (0.9009ms)
+✔ CP-09 · RF-010 tabla de decisión: impacto + urgencia (9 reglas y entradas fuera de rango) (0.5041ms)
+✔ CP-10 · RF-014 frontera del plazo Alta (4 h hábiles): 3 h 59 min, 4 h y 4 h 01 min (1.7251ms)
+✔ CP-11 · caja blanca de escalarVencidas: los cuatro caminos independientes (V(G) = 4) (17.2944ms)
+✔ RN-001: el folio sigue el formato CF-AAAAMMDD-XXXX y continúa el consecutivo (14.5ms)
+✔ RF-010: la matriz provisional calcula la prioridad de los folios de Figma (0.247ms)
+✔ Strategy: se puede cambiar la regla sin tocar Incidencias (1.0887ms)
+✔ Tabla 30: transiciones y quién las ejecuta (0.2238ms)
+✔ RF-001/RF-002: acceso con correo institucional y permisos por rol (0.2913ms)
+✔ FLU-01: el registro valida los pasos y genera folio con prioridad (1.016ms)
+✔ RN-005 / RF-004: la foto debe ser JPEG, PNG o WebP de hasta 5 MB (0.3145ms)
+✔ FLU-02: la Mesa valida, vincula el duplicado, clasifica y asigna (1.7312ms)
+✔ PAN-08: sin técnicos para la categoría no se puede asignar (0.9874ms)
+✔ FLU-03: diagnóstico, espera, resolución con evidencia y validación (2.0993ms)
+✔ RN-008: solo el Supervisor reasigna, con motivo (0.9791ms)
+✔ RN-007: el reportante no ve notas internas ni diagnóstico (0.7489ms)
+✔ RN-004 / RN-009: reapertura dentro de 48 horas hábiles (1.4989ms)
+✔ CU-08: indicadores sin duplicados y exportación CSV (2.1212ms)
+✔ RN-010: el técnico corrige la categoría después del diagnóstico (0.5357ms)
+✔ CP-01 · PB-01: el plazo vence 4 h hábiles después del registro en prioridad Alta (2.1198ms)
+✔ CP-02 · PB-01 (frontera): el fin de semana no cuenta y el vencimiento exacto ya es vencida (0.5197ms)
+✔ CP-03 · PB-01 (negativa): resueltas, cerradas y duplicadas no tienen plazo vigente (0.5549ms)
+✔ CP-04 · PB-02: al arrancar la demo se escalan solo las incidencias con plazo vencido (16.5836ms)
+✔ CP-05 · PB-02: Supervisión recibe aviso y la bitácora registra al Sistema (1.215ms)
+✔ CP-06 · PB-02 (negativa): una incidencia se escala una sola vez (0.9609ms)
+✔ CP-07 · PB-02 (frontera): una Alta vencida se escala sin subir de Alta y conserva su vencimiento (0.8306ms)
+RNF-001 tiempos (ms): 1.899, 0.396, 0.187, 0.093, 0.136
+RF-002 intentos no autorizados bloqueados: 6 de 6
+✔ CP-17 · RNF-001 desempeño: consulta de folios y tablero en ≤ 2.0 s (5 mediciones) (22.6434ms)
+✔ CP-18 · RF-002 seguridad: cada acción protegida se bloquea para los roles sin permiso (1.4292ms)
+✔ CP-19 · RNF-004 seguridad: el reportante no recibe el 100 % de las notas internas (0.7139ms)
+✖ CP-20 · RNF-005 seguridad: la bitácora de auditoría no se puede modificar (2.5777ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 29
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1041.3183
+
+✖ failing tests:
+
+test at pruebas\calidad.test.js:21:1
+✖ CP-21 · DEF-001: el plazo de una incidencia reabierta corre desde la reapertura (14.3894ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  true !== false
+  
+      at TestContext.<anonymous> (file:///C:/Users/samue/OneDrive/Documentos/PROYECTOS/TILIN/INGENIERIA%20DE%20SOFTWARE/PRACTICA%205%20-%20CALIDAD%20PRUEBAS%20CIERRE/build/inicial/pruebas/calidad.test.js:25:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.start (node:internal/test_runner/test:1177:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:385:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: true,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at pruebas\calidad.test.js:29:1
+✖ CP-22 · DEF-001: reabrir no provoca un escalamiento inmediato (1.5691ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  true !== false
+  
+      at TestContext.<anonymous> (file:///C:/Users/samue/OneDrive/Documentos/PROYECTOS/TILIN/INGENIERIA%20DE%20SOFTWARE/PRACTICA%205%20-%20CALIDAD%20PRUEBAS%20CIERRE/build/inicial/pruebas/calidad.test.js:32:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: true,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at pruebas\no-funcionales.test.js:62:1
+✖ CP-20 · RNF-005 seguridad: la bitácora de auditoría no se puede modificar (2.5777ms)
+  AssertionError [ERR_ASSERTION]: el registro no debe cambiar
+  + actual - expected
+  
+  + 'alterado'
+  - 'Registró la incidencia'
+  
+      at TestContext.<anonymous> (file:///C:/Users/samue/OneDrive/Documentos/PROYECTOS/TILIN/INGENIERIA%20DE%20SOFTWARE/PRACTICA%205%20-%20CALIDAD%20PRUEBAS%20CIERRE/build/inicial/pruebas/no-funcionales.test.js:70:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1306:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:897:18)
+      at Test.postRun (node:internal/test_runner/test:1447:19)
+      at Test.run (node:internal/test_runner/test:1372:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'alterado',
+    expected: 'Registró la incidencia',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

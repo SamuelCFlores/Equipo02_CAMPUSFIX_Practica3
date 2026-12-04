@@ -255,7 +255,7 @@ function bitacoraInicial(incidencias) {
       });
     });
   }
-  return filas.sort((a, b) => a.fecha.localeCompare(b.fecha)).map((f, k) => ({ n: k + 1, ...f }));
+  return filas.sort((a, b) => a.fecha.localeCompare(b.fecha)).map((f, k) => Object.freeze({ n: k + 1, ...f }));
 }
 
 export function crearBaseInicial() {

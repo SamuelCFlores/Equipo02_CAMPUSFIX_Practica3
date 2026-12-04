@@ -1,0 +1,37 @@
+# 2026-12-02 22:21:34  npm test  (P5 · TDD Green DEF-001)
+
+> campusfix-prototipo@0.2.0 test
+> node --test "pruebas/*.test.js"
+
+✔ CP-21 · DEF-001: el plazo de una incidencia reabierta corre desde la reapertura (27.1866ms)
+✔ CP-22 · DEF-001: reabrir no provoca un escalamiento inmediato (1.8617ms)
+✔ RN-001: el folio sigue el formato CF-AAAAMMDD-XXXX y continúa el consecutivo (19.6283ms)
+✔ RF-010: la matriz provisional calcula la prioridad de los folios de Figma (0.57ms)
+✔ Strategy: se puede cambiar la regla sin tocar Incidencias (1.7674ms)
+✔ Tabla 30: transiciones y quién las ejecuta (0.3942ms)
+✔ RF-001/RF-002: acceso con correo institucional y permisos por rol (0.415ms)
+✔ FLU-01: el registro valida los pasos y genera folio con prioridad (1.8647ms)
+✔ RN-005 / RF-004: la foto debe ser JPEG, PNG o WebP de hasta 5 MB (0.7872ms)
+✔ FLU-02: la Mesa valida, vincula el duplicado, clasifica y asigna (3.3576ms)
+✔ PAN-08: sin técnicos para la categoría no se puede asignar (1.126ms)
+✔ FLU-03: diagnóstico, espera, resolución con evidencia y validación (2.7435ms)
+✔ RN-008: solo el Supervisor reasigna, con motivo (2.3875ms)
+✔ RN-007: el reportante no ve notas internas ni diagnóstico (1.415ms)
+✔ RN-004 / RN-009: reapertura dentro de 48 horas hábiles (2.3056ms)
+✔ CU-08: indicadores sin duplicados y exportación CSV (2.4538ms)
+✔ RN-010: el técnico corrige la categoría después del diagnóstico (1.3713ms)
+✔ CP-01 · PB-01: el plazo vence 4 h hábiles después del registro en prioridad Alta (3.0511ms)
+✔ CP-02 · PB-01 (frontera): el fin de semana no cuenta y el vencimiento exacto ya es vencida (0.6026ms)
+✔ CP-03 · PB-01 (negativa): resueltas, cerradas y duplicadas no tienen plazo vigente (0.3488ms)
+✔ CP-04 · PB-02: al arrancar la demo se escalan solo las incidencias con plazo vencido (22.4981ms)
+✔ CP-05 · PB-02: Supervisión recibe aviso y la bitácora registra al Sistema (1.2534ms)
+✔ CP-06 · PB-02 (negativa): una incidencia se escala una sola vez (1.5084ms)
+✔ CP-07 · PB-02 (frontera): una Alta vencida se escala sin subir de Alta y conserva su vencimiento (1.0371ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 856.9206

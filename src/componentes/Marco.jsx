@@ -168,7 +168,7 @@ export function Marco({ actual, children }) {
           {children}
           <footer className="pie">
             <span>CAMPUSFIX · Servicio de infraestructura</span>
-            <span>Prototipo de la Práctica 3 · Equipo02</span>
+            <span>Prototipo CAMPUSFIX v1.0.0-rc.1 · Equipo02</span>
           </footer>
         </main>
       </div>

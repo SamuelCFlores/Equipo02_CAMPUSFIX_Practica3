@@ -1,0 +1,47 @@
+# 2026-12-02 22:34:01  npm test  (P5 · suite final, versión 1.0.0-rc.1)
+
+> campusfix-prototipo@1.0.0-rc.1 test
+> node --test "pruebas/*.test.js"
+
+✔ CP-21 · DEF-001: el plazo de una incidencia reabierta corre desde la reapertura (18.3184ms)
+✔ CP-22 · DEF-001: reabrir no provoca un escalamiento inmediato (2.3053ms)
+✔ CP-08 · RF-003 partición y frontera: descripción de 14, 15 y 16 caracteres; vacía y solo espacios (1.8574ms)
+✔ CP-09 · RF-010 tabla de decisión: impacto + urgencia (9 reglas y entradas fuera de rango) (0.6859ms)
+✔ CP-10 · RF-014 frontera del plazo Alta (4 h hábiles): 3 h 59 min, 4 h y 4 h 01 min (1.515ms)
+✔ CP-11 · caja blanca de escalarVencidas: los cuatro caminos independientes (V(G) = 4) (13.7998ms)
+✔ RN-001: el folio sigue el formato CF-AAAAMMDD-XXXX y continúa el consecutivo (17.4452ms)
+✔ RF-010: la matriz provisional calcula la prioridad de los folios de Figma (0.6155ms)
+✔ Strategy: se puede cambiar la regla sin tocar Incidencias (0.8358ms)
+✔ Tabla 30: transiciones y quién las ejecuta (0.1501ms)
+✔ RF-001/RF-002: acceso con correo institucional y permisos por rol (0.1545ms)
+✔ FLU-01: el registro valida los pasos y genera folio con prioridad (0.7961ms)
+✔ RN-005 / RF-004: la foto debe ser JPEG, PNG o WebP de hasta 5 MB (0.155ms)
+✔ FLU-02: la Mesa valida, vincula el duplicado, clasifica y asigna (1.664ms)
+✔ PAN-08: sin técnicos para la categoría no se puede asignar (0.5699ms)
+✔ FLU-03: diagnóstico, espera, resolución con evidencia y validación (1.4848ms)
+✔ RN-008: solo el Supervisor reasigna, con motivo (0.4939ms)
+✔ RN-007: el reportante no ve notas internas ni diagnóstico (0.7254ms)
+✔ RN-004 / RN-009: reapertura dentro de 48 horas hábiles (1.4712ms)
+✔ CU-08: indicadores sin duplicados y exportación CSV (1.7608ms)
+✔ RN-010: el técnico corrige la categoría después del diagnóstico (1.0709ms)
+✔ CP-01 · PB-01: el plazo vence 4 h hábiles después del registro en prioridad Alta (2.2246ms)
+✔ CP-02 · PB-01 (frontera): el fin de semana no cuenta y el vencimiento exacto ya es vencida (0.4628ms)
+✔ CP-03 · PB-01 (negativa): resueltas, cerradas y duplicadas no tienen plazo vigente (0.3202ms)
+✔ CP-04 · PB-02: al arrancar la demo se escalan solo las incidencias con plazo vencido (15.045ms)
+✔ CP-05 · PB-02: Supervisión recibe aviso y la bitácora registra al Sistema (0.7952ms)
+✔ CP-06 · PB-02 (negativa): una incidencia se escala una sola vez (0.5782ms)
+✔ CP-07 · PB-02 (frontera): una Alta vencida se escala sin subir de Alta y conserva su vencimiento (0.607ms)
+RNF-001 tiempos (ms): 1.396, 0.264, 0.177, 0.120, 0.162
+RF-002 intentos no autorizados bloqueados: 6 de 6
+✔ CP-17 · RNF-001 desempeño: consulta de folios y tablero en ≤ 2.0 s (5 mediciones) (23.954ms)
+✔ CP-18 · RF-002 seguridad: cada acción protegida se bloquea para los roles sin permiso (1.33ms)
+✔ CP-19 · RNF-004 seguridad: el reportante no recibe el 100 % de las notas internas (0.6893ms)
+✔ CP-20 · RNF-005 seguridad: la bitácora de auditoría no se puede modificar (0.6066ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1016.6461

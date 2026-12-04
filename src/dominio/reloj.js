@@ -55,6 +55,19 @@ export function horasHabilesEntre(desde, hasta) {
   return ms / 3600000;
 }
 
+/**
+ * Plazo de `horas` hábiles que corre desde `desde`: cuándo vence, si ya venció en `ahora` y cuántas
+ * horas hábiles quedan. Lo usan la reapertura (RF-017) y el plazo de atención (RF-014).
+ */
+export function plazoHabil(desde, horas, ahora) {
+  const usadas = horasHabilesEntre(desde, ahora);
+  return {
+    vence: sumarHorasHabiles(desde, horas).toISOString(),
+    vencido: usadas >= horas,
+    horasRestantes: Math.max(0, horas - usadas),
+  };
+}
+
 /** Fecha en la que se cumplen `horas` hábiles a partir de `desde`. */
 export function sumarHorasHabiles(desde, horas) {
   let restante = horas * 3600000;

@@ -1,0 +1,7 @@
+﻿Indicador,Fórmula (× 100),Inicial (num/den),Inicial,Final (num/den),Final
+Cobertura de requisitos,Requisitos con prueba ejecutada / requisitos evaluados,16/16,100.0 %,16/16,100.0 %
+Avance de ejecución,Casos aprobados o fallidos / casos planificados,38/41,92.7 %,38/41,92.7 %
+Tasa de aprobación,Aprobados / (aprobados + fallidos),35/38,92.1 %,38/38,100.0 %
+Tasa de fallos,Fallidos / (aprobados + fallidos),3/38,7.9 %,0/38,0.0 %
+Corrección de defectos,Defectos corregidos y verificados / defectos identificados,0/2,0.0 %,2/2,100.0 %
+Automatización,Casos distintos automatizados / casos distintos diseñados,38/41,92.7 %,38/41,92.7 %

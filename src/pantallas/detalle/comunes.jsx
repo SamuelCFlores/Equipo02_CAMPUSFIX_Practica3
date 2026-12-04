@@ -5,6 +5,7 @@ import { usuario, ROLES, puede } from '../../dominio/accesos.js';
 import { ubicacion, NIVEL_IMPACTO, NIVEL_URGENCIA } from '../../dominio/catalogos.js';
 import { agregarNota } from '../../dominio/incidencias.js';
 import { describirFoto } from '../../dominio/evidencias.js';
+import { plazoAtencion } from '../../dominio/escalamiento.js';
 import { fechaCorta, fechaLarga } from '../../dominio/reloj.js';
 import { Aviso, Campo, Chip, Dato, Icono, Prioridad, aria } from '../../componentes/ui.jsx';
 
@@ -29,6 +30,28 @@ export function FotoVista({ foto }) {
         {foto.nombre} · {describirFoto(foto)} · {fechaCorta(foto.fecha)}
       </figcaption>
     </figure>
+  );
+}
+
+/** Plazo de atención y escalamiento automático, solo para el personal operativo (RF-014). */
+function PlazoAtencion({ inc }) {
+  const { ahora } = useDatos();
+  const plazo = plazoAtencion(inc, ahora.toISOString());
+  if (inc.escalamiento) {
+    return (
+      <Aviso tipo="alerta" titulo="Plazo de atención vencido · escalada automáticamente">
+        Venció el {fechaLarga(inc.escalamiento.vencio)}. El sistema la escaló el {fechaLarga(inc.escalamiento.fecha)}
+        {inc.escalamiento.de === inc.escalamiento.a ? ` y conserva la prioridad ${inc.escalamiento.a}` : ` de prioridad ${inc.escalamiento.de} a ${inc.escalamiento.a}`}, y avisó a
+        Supervisión.
+      </Aviso>
+    );
+  }
+  if (!plazo.aplica) return null;
+  return (
+    <Dato etiqueta={`Plazo de atención · ${plazo.horas} h hábiles (provisional)`}>
+      Vence el {fechaLarga(plazo.vence)}
+      {plazo.vencida ? ' · vencido' : ` · quedan ${plazo.horasRestantes.toFixed(1)} h`}
+    </Dato>
   );
 }
 
@@ -58,6 +81,7 @@ export function Informacion({ inc }) {
           {inc.critica && ' · Falla crítica (afecta un espacio completo)'}
         </p>
       )}
+      {operativo && <PlazoAtencion inc={inc} />}
       <Dato etiqueta="Reportante">{operativo || propio ? nombre(inc.reportante) : 'Integrante de la comunidad'}</Dato>
       <Dato etiqueta="Fecha de reporte">{fechaLarga(inc.fecha)}</Dato>
       <div className="dato">
